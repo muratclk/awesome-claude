@@ -309,6 +309,7 @@ The Model Context Protocol is an open standard, created by Anthropic, for connec
 
 ## Notable Open-Source Projects
 
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Rust CLI compressing prompts/context so Claude limits last longer (87.8% benchmark saving).
 - [opcode](https://github.com/winfunc/opcode) - Desktop GUI and toolkit for managing Claude Code sessions and custom agents (formerly Claudia).
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open-source autonomous software-engineering agent platform that runs on Claude (and other) models.
 - [STORM](https://github.com/stanford-oval/storm) - Stanford's LLM knowledge-curation system that writes cited, Wikipedia-style reports; works with Claude via LiteLLM.
